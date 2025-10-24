@@ -1,0 +1,7779 @@
+{
+  "analysis_data": {
+    "stats_globales": {
+      "total_offres_analysees": 1801,
+      "offres_classifiees": 1132,
+      "taux_classification": 62.853970016657414,
+      "secteurs_identifies": 8,
+      "repartition_secteurs": {
+        "Finance_Banque": 12,
+        "TIC_Digital": 145,
+        "Marketing_Commercial": 47,
+        "RH_Management": 885,
+        "Logistique_Transport": 6,
+        "Ingenierie_Technique": 15,
+        "Agriculture_Agroalimentaire": 7,
+        "Education_Formation": 15
+      }
+    },
+    "secteurs_competences": {
+      "Finance_Banque": {
+        "total_offres": 12,
+        "competences_top20": [
+          {
+            "competence": "contrôle de gestion",
+            "demande_absolue": 6,
+            "demande_relative": 50.0,
+            "importance": "Moyenne"
+          },
+          {
+            "competence": "analyse",
+            "demande_absolue": 6,
+            "demande_relative": 50.0,
+            "importance": "Moyenne"
+          },
+          {
+            "competence": "audit",
+            "demande_absolue": 6,
+            "demande_relative": 50.0,
+            "importance": "Moyenne"
+          },
+          {
+            "competence": "trésorerie",
+            "demande_absolue": 4,
+            "demande_relative": 33.3,
+            "importance": "Moyenne"
+          },
+          {
+            "competence": "organisation",
+            "demande_absolue": 4,
+            "demande_relative": 33.3,
+            "importance": "Moyenne"
+          },
+          {
+            "competence": "travail en équipe",
+            "demande_absolue": 3,
+            "demande_relative": 25.0,
+            "importance": "Moyenne"
+          },
+          {
+            "competence": "sage",
+            "demande_absolue": 3,
+            "demande_relative": 25.0,
+            "importance": "Moyenne"
+          },
+          {
+            "competence": "leadership",
+            "demande_absolue": 2,
+            "demande_relative": 16.7,
+            "importance": "Faible"
+          }
+        ],
+        "competences_essentielles": [
+          "contrôle de gestion",
+          "analyse",
+          "audit"
+        ],
+        "competences_importantes": [
+          "trésorerie",
+          "organisation",
+          "travail en équipe",
+          "sage"
+        ],
+        "competences_complementaires": [
+          "leadership"
+        ]
+      },
+      "Ingenierie_Technique": {
+        "total_offres": 15,
+        "competences_top20": [
+          {
+            "competence": "travail en équipe",
+            "demande_absolue": 1,
+            "demande_relative": 6.7,
+            "importance": "Faible"
+          }
+        ],
+        "competences_essentielles": [],
+        "competences_importantes": [],
+        "competences_complementaires": [
+          "travail en équipe"
+        ]
+      },
+      "Education_Formation": {
+        "total_offres": 15,
+        "competences_top20": [
+          {
+            "competence": "travail en équipe",
+            "demande_absolue": 3,
+            "demande_relative": 20.0,
+            "importance": "Faible"
+          },
+          {
+            "competence": "évaluation",
+            "demande_absolue": 3,
+            "demande_relative": 20.0,
+            "importance": "Faible"
+          },
+          {
+            "competence": "organisation",
+            "demande_absolue": 1,
+            "demande_relative": 6.7,
+            "importance": "Faible"
+          },
+          {
+            "competence": "communication",
+            "demande_absolue": 1,
+            "demande_relative": 6.7,
+            "importance": "Faible"
+          }
+        ],
+        "competences_essentielles": [],
+        "competences_importantes": [
+          "travail en équipe",
+          "évaluation"
+        ],
+        "competences_complementaires": [
+          "organisation",
+          "communication"
+        ]
+      },
+      "RH_Management": {
+        "total_offres": 885,
+        "competences_top20": [
+          {
+            "competence": "formation",
+            "demande_absolue": 879,
+            "demande_relative": 99.3,
+            "importance": "Élevée"
+          },
+          {
+            "competence": "leadership",
+            "demande_absolue": 871,
+            "demande_relative": 98.4,
+            "importance": "Élevée"
+          },
+          {
+            "competence": "communication",
+            "demande_absolue": 63,
+            "demande_relative": 7.1,
+            "importance": "Faible"
+          },
+          {
+            "competence": "recrutement",
+            "demande_absolue": 22,
+            "demande_relative": 2.5,
+            "importance": "Faible"
+          },
+          {
+            "competence": "travail en équipe",
+            "demande_absolue": 5,
+            "demande_relative": 0.6,
+            "importance": "Faible"
+          },
+          {
+            "competence": "organisation",
+            "demande_absolue": 4,
+            "demande_relative": 0.5,
+            "importance": "Faible"
+          },
+          {
+            "competence": "excel",
+            "demande_absolue": 3,
+            "demande_relative": 0.3,
+            "importance": "Faible"
+          },
+          {
+            "competence": "ifrs",
+            "demande_absolue": 3,
+            "demande_relative": 0.3,
+            "importance": "Faible"
+          },
+          {
+            "competence": "rigueur",
+            "demande_absolue": 3,
+            "demande_relative": 0.3,
+            "importance": "Faible"
+          },
+          {
+            "competence": "analyse",
+            "demande_absolue": 1,
+            "demande_relative": 0.1,
+            "importance": "Faible"
+          },
+          {
+            "competence": "sap",
+            "demande_absolue": 1,
+            "demande_relative": 0.1,
+            "importance": "Faible"
+          }
+        ],
+        "competences_essentielles": [
+          "formation",
+          "leadership"
+        ],
+        "competences_importantes": [],
+        "competences_complementaires": [
+          "communication",
+          "recrutement",
+          "travail en équipe",
+          "organisation",
+          "excel",
+          "ifrs",
+          "rigueur",
+          "analyse",
+          "sap"
+        ]
+      },
+      "TIC_Digital": {
+        "total_offres": 145,
+        "competences_top20": [
+          {
+            "competence": "rest",
+            "demande_absolue": 46,
+            "demande_relative": 31.7,
+            "importance": "Moyenne"
+          },
+          {
+            "competence": "leadership",
+            "demande_absolue": 46,
+            "demande_relative": 31.7,
+            "importance": "Moyenne"
+          },
+          {
+            "competence": "travail en équipe",
+            "demande_absolue": 38,
+            "demande_relative": 26.2,
+            "importance": "Moyenne"
+          },
+          {
+            "competence": "api rest",
+            "demande_absolue": 16,
+            "demande_relative": 11.0,
+            "importance": "Faible"
+          },
+          {
+            "competence": "java",
+            "demande_absolue": 16,
+            "demande_relative": 11.0,
+            "importance": "Faible"
+          },
+          {
+            "competence": "javascript",
+            "demande_absolue": 15,
+            "demande_relative": 10.3,
+            "importance": "Faible"
+          },
+          {
+            "competence": "api",
+            "demande_absolue": 14,
+            "demande_relative": 9.7,
+            "importance": "Faible"
+          },
+          {
+            "competence": "git",
+            "demande_absolue": 12,
+            "demande_relative": 8.3,
+            "importance": "Faible"
+          },
+          {
+            "competence": "communication",
+            "demande_absolue": 8,
+            "demande_relative": 5.5,
+            "importance": "Faible"
+          },
+          {
+            "competence": "python",
+            "demande_absolue": 8,
+            "demande_relative": 5.5,
+            "importance": "Faible"
+          },
+          {
+            "competence": "react",
+            "demande_absolue": 8,
+            "demande_relative": 5.5,
+            "importance": "Faible"
+          },
+          {
+            "competence": "angular",
+            "demande_absolue": 8,
+            "demande_relative": 5.5,
+            "importance": "Faible"
+          },
+          {
+            "competence": "css",
+            "demande_absolue": 8,
+            "demande_relative": 5.5,
+            "importance": "Faible"
+          },
+          {
+            "competence": "html",
+            "demande_absolue": 8,
+            "demande_relative": 5.5,
+            "importance": "Faible"
+          },
+          {
+            "competence": "laravel",
+            "demande_absolue": 7,
+            "demande_relative": 4.8,
+            "importance": "Faible"
+          },
+          {
+            "competence": "aws",
+            "demande_absolue": 7,
+            "demande_relative": 4.8,
+            "importance": "Faible"
+          },
+          {
+            "competence": "organisation",
+            "demande_absolue": 6,
+            "demande_relative": 4.1,
+            "importance": "Faible"
+          },
+          {
+            "competence": "sql",
+            "demande_absolue": 6,
+            "demande_relative": 4.1,
+            "importance": "Faible"
+          },
+          {
+            "competence": "agile",
+            "demande_absolue": 6,
+            "demande_relative": 4.1,
+            "importance": "Faible"
+          },
+          {
+            "competence": "analyse",
+            "demande_absolue": 4,
+            "demande_relative": 2.8,
+            "importance": "Faible"
+          }
+        ],
+        "competences_essentielles": [],
+        "competences_importantes": [
+          "rest",
+          "leadership",
+          "travail en équipe"
+        ],
+        "competences_complementaires": [
+          "api rest",
+          "java",
+          "javascript",
+          "api",
+          "git",
+          "communication",
+          "python",
+          "react",
+          "angular",
+          "css",
+          "html",
+          "laravel",
+          "aws",
+          "organisation",
+          "sql",
+          "agile",
+          "analyse"
+        ]
+      },
+      "Marketing_Commercial": {
+        "total_offres": 47,
+        "competences_top20": [
+          {
+            "competence": "communication",
+            "demande_absolue": 31,
+            "demande_relative": 66.0,
+            "importance": "Élevée"
+          },
+          {
+            "competence": "leadership",
+            "demande_absolue": 28,
+            "demande_relative": 59.6,
+            "importance": "Élevée"
+          },
+          {
+            "competence": "sem",
+            "demande_absolue": 11,
+            "demande_relative": 23.4,
+            "importance": "Moyenne"
+          },
+          {
+            "competence": "travail en équipe",
+            "demande_absolue": 7,
+            "demande_relative": 14.9,
+            "importance": "Faible"
+          },
+          {
+            "competence": "analyse",
+            "demande_absolue": 4,
+            "demande_relative": 8.5,
+            "importance": "Faible"
+          },
+          {
+            "competence": "rigueur",
+            "demande_absolue": 3,
+            "demande_relative": 6.4,
+            "importance": "Faible"
+          },
+          {
+            "competence": "négociation",
+            "demande_absolue": 1,
+            "demande_relative": 2.1,
+            "importance": "Faible"
+          },
+          {
+            "competence": "organisation",
+            "demande_absolue": 1,
+            "demande_relative": 2.1,
+            "importance": "Faible"
+          }
+        ],
+        "competences_essentielles": [
+          "communication",
+          "leadership"
+        ],
+        "competences_importantes": [
+          "sem"
+        ],
+        "competences_complementaires": [
+          "travail en équipe",
+          "analyse",
+          "rigueur",
+          "négociation",
+          "organisation"
+        ]
+      },
+      "Agriculture_Agroalimentaire": {
+        "total_offres": 7,
+        "competences_top20": [
+          {
+            "competence": "élevage",
+            "demande_absolue": 1,
+            "demande_relative": 14.3,
+            "importance": "Faible"
+          },
+          {
+            "competence": "organisation",
+            "demande_absolue": 1,
+            "demande_relative": 14.3,
+            "importance": "Faible"
+          }
+        ],
+        "competences_essentielles": [],
+        "competences_importantes": [],
+        "competences_complementaires": [
+          "élevage",
+          "organisation"
+        ]
+      },
+      "Logistique_Transport": {
+        "total_offres": 6,
+        "competences_top20": [
+          {
+            "competence": "travail en équipe",
+            "demande_absolue": 6,
+            "demande_relative": 100.0,
+            "importance": "Élevée"
+          },
+          {
+            "competence": "organisation",
+            "demande_absolue": 3,
+            "demande_relative": 50.0,
+            "importance": "Moyenne"
+          }
+        ],
+        "competences_essentielles": [
+          "travail en équipe",
+          "organisation"
+        ],
+        "competences_importantes": [],
+        "competences_complementaires": []
+      }
+    },
+    "classification_detail": [
+      {
+        "index": 2,
+        "secteur": "Finance_Banque",
+        "confidence": 0.8,
+        "title": "Contrôleur de Gestion Expérimenté"
+      },
+      {
+        "index": 3,
+        "secteur": "Ingenierie_Technique",
+        "confidence": 0.6,
+        "title": "Technicien Supérieur pour l´Hygiène et Maintenance des Équipements"
+      },
+      {
+        "index": 4,
+        "secteur": "Education_Formation",
+        "confidence": 0.6,
+        "title": "Chargé de Relation Client H/F"
+      },
+      {
+        "index": 7,
+        "secteur": "Education_Formation",
+        "confidence": 0.7,
+        "title": "Enseignant(e)"
+      },
+      {
+        "index": 8,
+        "secteur": "RH_Management",
+        "confidence": 0.5,
+        "title": "Manager Boulangerie Pâtisserie"
+      },
+      {
+        "index": 9,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": "Stagiaire Assistant (e) Communication"
+      },
+      {
+        "index": 11,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": "Alternant Data Engineer (F/H)"
+      },
+      {
+        "index": 12,
+        "secteur": "Ingenierie_Technique",
+        "confidence": 0.5,
+        "title": "Couturiers/Couturières (H/F) - Spécialisation Vêtements Homme et Femme"
+      },
+      {
+        "index": 14,
+        "secteur": "Finance_Banque",
+        "confidence": 0.4,
+        "title": "Consultant(e) Junior en Expertise Comptable"
+      },
+      {
+        "index": 16,
+        "secteur": "Education_Formation",
+        "confidence": 0.6,
+        "title": "Formateur (Machines à Coudre Industrielles) H/F"
+      },
+      {
+        "index": 20,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": "Développeur Mobile et Flutter"
+      },
+      {
+        "index": 21,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": "Chargé de Suivi Évaluation Redevabilité et Apprentissage (H/F)"
+      },
+      {
+        "index": 24,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": "Human Resources Director"
+      },
+      {
+        "index": 25,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": "Head Of Finance"
+      },
+      {
+        "index": 26,
+        "secteur": "TIC_Digital",
+        "confidence": 0.8,
+        "title": "Développeur Fullstack"
+      },
+      {
+        "index": 27,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": "Assistante Administrative et Commerciale"
+      },
+      {
+        "index": 28,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": "Assistant(e) Enseignant(e) en Cybersécurité"
+      },
+      {
+        "index": 29,
+        "secteur": "Education_Formation",
+        "confidence": 0.6,
+        "title": "Offre d’Apprentissage en Photographie et Réalisation"
+      },
+      {
+        "index": 30,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.8,
+        "title": "Directeur des Ventes Médicales"
+      },
+      {
+        "index": 31,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": "Délégué Médical"
+      },
+      {
+        "index": 32,
+        "secteur": "Agriculture_Agroalimentaire",
+        "confidence": 0.8,
+        "title": "Ingénieur/Technicien en Agroécologie et Agriculture Durable"
+      },
+      {
+        "index": 34,
+        "secteur": "Education_Formation",
+        "confidence": 0.6,
+        "title": "Agents de Suivi-évaluation"
+      },
+      {
+        "index": 35,
+        "secteur": "Agriculture_Agroalimentaire",
+        "confidence": 0.5,
+        "title": "Spécialistes en Sauvegarde Environnementale et Sociale"
+      },
+      {
+        "index": 38,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": "UX/UI Marketing Designer"
+      },
+      {
+        "index": 40,
+        "secteur": "Marketing_Commercial",
+        "confidence": 1.0,
+        "title": "Responsable Marketing"
+      },
+      {
+        "index": 41,
+        "secteur": "Logistique_Transport",
+        "confidence": 1.0,
+        "title": "Un/e Assistant(e) logistique"
+      },
+      {
+        "index": 42,
+        "secteur": "Logistique_Transport",
+        "confidence": 0.6,
+        "title": "Relais HSE"
+      },
+      {
+        "index": 43,
+        "secteur": "Ingenierie_Technique",
+        "confidence": 0.6,
+        "title": "Recrutement de 30 Techniciens ISP"
+      },
+      {
+        "index": 44,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": "Assistant(e) Ressources Humaines"
+      },
+      {
+        "index": 45,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.8,
+        "title": "Stagiaire Commercial H/F"
+      },
+      {
+        "index": 48,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": "Responsable Communication, Marketing & Partenariats"
+      },
+      {
+        "index": 49,
+        "secteur": "Finance_Banque",
+        "confidence": 1.0,
+        "title": "Auditeur Interne Polyvalent & Généraliste"
+      },
+      {
+        "index": 50,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": "Développeur Sénior Laravel"
+      },
+      {
+        "index": 52,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.4,
+        "title": "Responsable Marketing & Croissance"
+      },
+      {
+        "index": 53,
+        "secteur": "Education_Formation",
+        "confidence": 0.7,
+        "title": "Enseignant(e)"
+      },
+      {
+        "index": 54,
+        "secteur": "Education_Formation",
+        "confidence": 0.4,
+        "title": "Stagiaire Monteur Vidéo Débutant(e)"
+      },
+      {
+        "index": 55,
+        "secteur": "TIC_Digital",
+        "confidence": 1.0,
+        "title": "Ingénieur d’Affaires Informatique (H/F)"
+      },
+      {
+        "index": 56,
+        "secteur": "Education_Formation",
+        "confidence": 0.6,
+        "title": "Offre D’Emploi – Enseignant(e) en Petite Enfance"
+      },
+      {
+        "index": 57,
+        "secteur": "TIC_Digital",
+        "confidence": 1.0,
+        "title": "COACH-FORMATEURS"
+      },
+      {
+        "index": 58,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.4,
+        "title": "Assistant(e) Administratif(ve) et Commercial(e) Bilingue"
+      },
+      {
+        "index": 60,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": "Commercial de Terrain (H/F)"
+      },
+      {
+        "index": 61,
+        "secteur": "TIC_Digital",
+        "confidence": 0.9,
+        "title": "Stagiaire en Community Manager"
+      },
+      {
+        "index": 62,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": "Stagiaire en Informatique"
+      },
+      {
+        "index": 66,
+        "secteur": "TIC_Digital",
+        "confidence": 1.0,
+        "title": "Développeur d´Application Web et Mobile"
+      },
+      {
+        "index": 67,
+        "secteur": "Agriculture_Agroalimentaire",
+        "confidence": 0.4,
+        "title": "Gérant de Ferme Avicole"
+      },
+      {
+        "index": 68,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": "Comptable Gestionnaire Confirmé"
+      },
+      {
+        "index": 69,
+        "secteur": "Finance_Banque",
+        "confidence": 0.6,
+        "title": "Comptable Gestionnaire Confirmé(e)"
+      },
+      {
+        "index": 70,
+        "secteur": "Education_Formation",
+        "confidence": 0.6,
+        "title": "Formateur (Machines à Coudre Industrielles) H/F"
+      },
+      {
+        "index": 71,
+        "secteur": "Ingenierie_Technique",
+        "confidence": 1.0,
+        "title": "Mécanicien Machine à Coudre Industrielle H/F"
+      },
+      {
+        "index": 72,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.4,
+        "title": "Secrétariat et Administration au Bureau"
+      },
+      {
+        "index": 73,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": "ANGULAR Developer (M/F)"
+      },
+      {
+        "index": 74,
+        "secteur": "Ingenierie_Technique",
+        "confidence": 0.5,
+        "title": "DevOps Engineer (M/F)"
+      },
+      {
+        "index": 75,
+        "secteur": "TIC_Digital",
+        "confidence": 0.8,
+        "title": "DOTNET Developer (M/F)"
+      },
+      {
+        "index": 76,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": "IOS Developer (M/F)"
+      },
+      {
+        "index": 77,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": "JAVA Developer (M/F)"
+      },
+      {
+        "index": 78,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": "JAVA JEE Developer (M/F)"
+      },
+      {
+        "index": 79,
+        "secteur": "TIC_Digital",
+        "confidence": 0.8,
+        "title": "JAVASCRIPT Developer (M/F)"
+      },
+      {
+        "index": 80,
+        "secteur": "TIC_Digital",
+        "confidence": 0.9,
+        "title": "KOTLIN Developer (M/F)"
+      },
+      {
+        "index": 81,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": "LARAVEL Developer (M/F)"
+      },
+      {
+        "index": 82,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": "NODE.JS Developer (M/F)"
+      },
+      {
+        "index": 83,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": "OBJECTIVE-C Developer (M/F)"
+      },
+      {
+        "index": 84,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": "PHP Developer (M/F)"
+      },
+      {
+        "index": 85,
+        "secteur": "TIC_Digital",
+        "confidence": 0.4,
+        "title": "PYTHON Developer (M/F)"
+      },
+      {
+        "index": 86,
+        "secteur": "TIC_Digital",
+        "confidence": 0.4,
+        "title": "QA Tester (M/F)"
+      },
+      {
+        "index": 87,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": "REACT Developer (M/F)"
+      },
+      {
+        "index": 88,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": "RUBY ON RAILS Developer (M/F)"
+      },
+      {
+        "index": 89,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": "SWIFT Developer (M/F)"
+      },
+      {
+        "index": 92,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": "UX / UI Designer (M/F)"
+      },
+      {
+        "index": 93,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": "AWS Cloud Architect (M/F)"
+      },
+      {
+        "index": 94,
+        "secteur": "TIC_Digital",
+        "confidence": 0.4,
+        "title": "AWS Solutions Architect (M/F)"
+      },
+      {
+        "index": 98,
+        "secteur": "TIC_Digital",
+        "confidence": 0.4,
+        "title": "Cloud Engineer (M/F)"
+      },
+      {
+        "index": 99,
+        "secteur": "RH_Management",
+        "confidence": 0.5,
+        "title": "Cloud Microservices Architect (M/F)"
+      },
+      {
+        "index": 100,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": "Cloud System Administrator (M/F)"
+      },
+      {
+        "index": 104,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": "GENESYS Architect (M/F)"
+      },
+      {
+        "index": 105,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": "Network Architect (M/F)"
+      },
+      {
+        "index": 106,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": "DBA IMS/DB2 Z/OS(H/F)"
+      },
+      {
+        "index": 109,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": "Consultant SAP ABAP (H/F)"
+      },
+      {
+        "index": 110,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": "Consultant SAP FI-CO/PS (H/F)"
+      },
+      {
+        "index": 111,
+        "secteur": "TIC_Digital",
+        "confidence": 0.4,
+        "title": "Consultant SAP EHS (H/F)"
+      },
+      {
+        "index": 112,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": "Consultant SAP Senior (H/F)"
+      },
+      {
+        "index": 113,
+        "secteur": "TIC_Digital",
+        "confidence": 0.4,
+        "title": "Consultant SAP MM/SD/EWM/PP/QM/CAR (H/F)"
+      },
+      {
+        "index": 114,
+        "secteur": "TIC_Digital",
+        "confidence": 0.8,
+        "title": "Lead Développeur Java JEE (H/F)"
+      },
+      {
+        "index": 203,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 204,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 205,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 206,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 207,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 208,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 209,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 210,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 211,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 212,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 213,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 214,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 215,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 216,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 217,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 218,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 219,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 220,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 221,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 222,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 223,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 224,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 225,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 226,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 227,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 228,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 229,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 230,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 231,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 232,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 233,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 234,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 235,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 236,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 237,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 238,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 239,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 240,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 241,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 242,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 243,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 244,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 245,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 246,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 247,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 248,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 249,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 250,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 251,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 252,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 253,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 254,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 255,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 256,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 257,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 258,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 259,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 260,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 261,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 262,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 263,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 264,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 265,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 266,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 267,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 268,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 269,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 270,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 271,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 272,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 273,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 274,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 275,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 276,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 277,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 278,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 279,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 280,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 281,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 282,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 283,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 284,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 285,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 286,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 287,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 288,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 289,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 290,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 291,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 292,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 293,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 294,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 295,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 296,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 297,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 298,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 299,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 300,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 301,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 302,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 303,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 304,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 305,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 306,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 307,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 308,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 309,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 310,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 311,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 312,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 313,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 314,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 315,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 316,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 317,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 318,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 319,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 320,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 321,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 322,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 323,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 324,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 325,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 326,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 327,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 328,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 329,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 330,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 331,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 332,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 333,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 334,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 335,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 336,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 337,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 338,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 339,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 340,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 341,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 342,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 343,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 344,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 345,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 346,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 347,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 348,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 349,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 350,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 351,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 352,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 353,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 354,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 355,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 356,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 357,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 358,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 359,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 360,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 361,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 362,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 363,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 364,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 365,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 366,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 367,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 368,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 369,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 370,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 371,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 372,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 373,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 374,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 375,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 376,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 377,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 378,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 379,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 380,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 381,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 382,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 383,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 384,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 385,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 386,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 387,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 388,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 389,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 390,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 391,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 392,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 393,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 394,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 395,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 396,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 397,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 398,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 399,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 400,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 401,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 402,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 403,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 404,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 405,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 406,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 407,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 408,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 409,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 410,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 411,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 412,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 413,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 414,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 415,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 416,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 417,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 418,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 419,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 420,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 421,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 422,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 423,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 424,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 425,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 426,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 427,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 428,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 429,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 430,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 431,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 432,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 433,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 434,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 435,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 436,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 437,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 438,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 439,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 440,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 441,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 442,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 443,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 444,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 445,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 446,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 447,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 448,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 449,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 450,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 451,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 452,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 453,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 454,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 455,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 456,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 457,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 458,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 459,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 460,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 461,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 462,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 463,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 464,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 465,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 466,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 467,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 468,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 469,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 470,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 471,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 472,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 473,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 474,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 475,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 476,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 477,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 478,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 479,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 480,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 481,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 482,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 483,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 484,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 485,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 486,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 487,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 488,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 489,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 490,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 491,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 492,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 493,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 494,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 495,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 496,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 497,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 498,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 499,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 500,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 501,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 502,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 503,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 504,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 505,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 506,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 507,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 508,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 509,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 510,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 511,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 512,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 513,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 514,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 515,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 516,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 517,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 518,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 519,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 520,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 521,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 522,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 523,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 524,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 525,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 526,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 527,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 528,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 529,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 530,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 531,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 532,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 533,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 534,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 535,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 536,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 537,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 538,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 539,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 540,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 541,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 542,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 543,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 544,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 545,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 546,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 547,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 548,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 549,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 550,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 551,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 552,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 553,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 554,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 555,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 556,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 557,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 558,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 559,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 560,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 561,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 562,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 563,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 564,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 565,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 566,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 567,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 568,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 569,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 570,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 571,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 572,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 573,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 574,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 575,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 576,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 577,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 578,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 579,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 580,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 581,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 582,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 583,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 584,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 585,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 586,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 587,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 588,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 589,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 590,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 591,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 592,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 593,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 594,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 595,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 596,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 597,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 598,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 599,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 600,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 601,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 602,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 603,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 604,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 605,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 606,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 607,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 608,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 609,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 610,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 611,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 612,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 613,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 614,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 615,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 616,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 617,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 618,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 619,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 620,
+        "secteur": "Finance_Banque",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 621,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 622,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 623,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 624,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 625,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 626,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 627,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 628,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 629,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 630,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 631,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 632,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 633,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 634,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 635,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 636,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 637,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 638,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 639,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 640,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 641,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 642,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 643,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 644,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 645,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 646,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 647,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 648,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 649,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 650,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 651,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 652,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 653,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 654,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 655,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 656,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 657,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 658,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 659,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 660,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 661,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 662,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 663,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 664,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 665,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 666,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 667,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 668,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 669,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 670,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 671,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 672,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 673,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 674,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 675,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 676,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 677,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 678,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 679,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 680,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 681,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 682,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 683,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 684,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 685,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 686,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 687,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 688,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 689,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 690,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 691,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 692,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 693,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 694,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 695,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 696,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 697,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 698,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 699,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 700,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 701,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 702,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 703,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 704,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 705,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 706,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 707,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 708,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 709,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 710,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 711,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 712,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 713,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 714,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 715,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 716,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 717,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 718,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 719,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 720,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 721,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 722,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 723,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 724,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 725,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 726,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 727,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 728,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 729,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 730,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 731,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 732,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 733,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 734,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 735,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 736,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 739,
+        "secteur": "Finance_Banque",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 740,
+        "secteur": "Ingenierie_Technique",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 741,
+        "secteur": "Education_Formation",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 742,
+        "secteur": "Ingenierie_Technique",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 743,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 744,
+        "secteur": "TIC_Digital",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 745,
+        "secteur": "TIC_Digital",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 746,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 748,
+        "secteur": "TIC_Digital",
+        "confidence": 0.4,
+        "title": NaN
+      },
+      {
+        "index": 749,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 750,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 751,
+        "secteur": "Finance_Banque",
+        "confidence": 0.4,
+        "title": NaN
+      },
+      {
+        "index": 753,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 754,
+        "secteur": "TIC_Digital",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 757,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 758,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 761,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 762,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 763,
+        "secteur": "TIC_Digital",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 764,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 765,
+        "secteur": "Education_Formation",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 766,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 767,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 768,
+        "secteur": "Agriculture_Agroalimentaire",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 769,
+        "secteur": "Education_Formation",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 770,
+        "secteur": "Agriculture_Agroalimentaire",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 771,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 772,
+        "secteur": "TIC_Digital",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 774,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 776,
+        "secteur": "Marketing_Commercial",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 777,
+        "secteur": "Logistique_Transport",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 778,
+        "secteur": "Logistique_Transport",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 779,
+        "secteur": "Ingenierie_Technique",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 780,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 781,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 784,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 785,
+        "secteur": "Finance_Banque",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 788,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 789,
+        "secteur": "Ingenierie_Technique",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 790,
+        "secteur": "TIC_Digital",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 791,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 792,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 793,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 794,
+        "secteur": "TIC_Digital",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 795,
+        "secteur": "TIC_Digital",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 796,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 797,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 798,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 799,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 800,
+        "secteur": "TIC_Digital",
+        "confidence": 0.4,
+        "title": NaN
+      },
+      {
+        "index": 801,
+        "secteur": "TIC_Digital",
+        "confidence": 0.4,
+        "title": NaN
+      },
+      {
+        "index": 802,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 803,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 804,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 807,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 808,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 809,
+        "secteur": "TIC_Digital",
+        "confidence": 0.4,
+        "title": NaN
+      },
+      {
+        "index": 820,
+        "secteur": "Ingenierie_Technique",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 825,
+        "secteur": "TIC_Digital",
+        "confidence": 0.4,
+        "title": NaN
+      },
+      {
+        "index": 827,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 828,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 829,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 830,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 831,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 832,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 833,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 834,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 835,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 836,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 837,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 838,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 839,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 840,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 841,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 842,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 843,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 844,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 845,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 846,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 847,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 848,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 849,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 850,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 851,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 852,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 853,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 854,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 855,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 856,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 857,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 858,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 859,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 860,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 861,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 862,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 863,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 864,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 865,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 866,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 867,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 868,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 869,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 870,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 871,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 872,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 873,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 874,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 875,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 876,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 877,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 878,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 879,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 880,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 881,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 882,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 883,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 884,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 885,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 886,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 887,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 888,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 889,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 890,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 891,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 892,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 893,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 894,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 895,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 896,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 897,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 898,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 899,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 900,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 901,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 902,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 903,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 904,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 905,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 906,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 907,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 908,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 909,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 910,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 911,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 912,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 913,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 914,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 915,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 916,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 917,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 918,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 919,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 920,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 921,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 922,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 923,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 924,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 925,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 926,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 927,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 928,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 929,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 930,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 931,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 932,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 933,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 934,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 935,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 936,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 937,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 938,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 939,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 940,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 941,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 942,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 943,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 944,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 945,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 946,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 947,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 948,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 949,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 950,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 951,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 952,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 953,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 954,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 955,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 956,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 957,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 958,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 959,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 960,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 961,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 962,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 963,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 964,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 965,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 966,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 967,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 968,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 969,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 970,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 971,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 972,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 973,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 974,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 975,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 976,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 977,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 978,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 979,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 980,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 981,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 982,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 983,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 984,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 985,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 986,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 987,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 988,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 989,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 990,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 991,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 992,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 993,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 994,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 995,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 996,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 997,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 998,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 999,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1000,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1001,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1002,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1003,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1004,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1005,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1006,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1007,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1008,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1009,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1010,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1011,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1012,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1013,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1014,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1015,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1016,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1017,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1018,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1019,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1020,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1021,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1022,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1023,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1024,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1025,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1026,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1027,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1028,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1029,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1030,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1031,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1032,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1033,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1034,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1035,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1036,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1037,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 1038,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1039,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1040,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1041,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1042,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1043,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 1044,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1045,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1046,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1047,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1048,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1049,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1050,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1051,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 1052,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1053,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1054,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1055,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1056,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1057,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1058,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1059,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1060,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1061,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1062,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1063,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1064,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1065,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1066,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1067,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1068,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1069,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1070,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1071,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1072,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1073,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1074,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1075,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1076,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 1077,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1078,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1079,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1080,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1081,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1082,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1083,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1084,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1085,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 1086,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1087,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1088,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1089,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1090,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1091,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1092,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1093,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1094,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1095,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1096,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1097,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1098,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 1099,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1100,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1101,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1102,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1103,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1104,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 1105,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1106,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1107,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1108,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1109,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1110,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1111,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1112,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1113,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1114,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1115,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1116,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1117,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1118,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1119,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1120,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1121,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1122,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1123,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 1124,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1125,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1126,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1127,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1128,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1129,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1130,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1131,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1132,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1133,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1134,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1135,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1136,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1137,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1138,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1139,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1140,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1141,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1142,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1143,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1144,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1145,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1146,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1147,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1148,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1149,
+        "secteur": "Finance_Banque",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1150,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1151,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1152,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1153,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1154,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1155,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1156,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1157,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1158,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1159,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1160,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1161,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1162,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1163,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1164,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1165,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1166,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1167,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1168,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1169,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1170,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1171,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1172,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1173,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1174,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1175,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1176,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1177,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 1178,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1179,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1180,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1181,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1182,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1183,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1184,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1185,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1186,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1187,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1188,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1189,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1190,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1191,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1192,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1193,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1194,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1195,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1196,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1197,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1198,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1199,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1200,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1201,
+        "secteur": "RH_Management",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1202,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 1203,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1204,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1205,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1206,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1207,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1208,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1209,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1210,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1211,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1212,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1213,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1214,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1215,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1216,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1217,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1218,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1219,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1220,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1221,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1222,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1223,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1224,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1227,
+        "secteur": "Finance_Banque",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1228,
+        "secteur": "Ingenierie_Technique",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1229,
+        "secteur": "Education_Formation",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1230,
+        "secteur": "Ingenierie_Technique",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 1231,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1232,
+        "secteur": "TIC_Digital",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 1233,
+        "secteur": "TIC_Digital",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1234,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1236,
+        "secteur": "TIC_Digital",
+        "confidence": 0.4,
+        "title": NaN
+      },
+      {
+        "index": 1237,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1238,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 1239,
+        "secteur": "Finance_Banque",
+        "confidence": 0.4,
+        "title": NaN
+      },
+      {
+        "index": 1241,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 1242,
+        "secteur": "TIC_Digital",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1245,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 1246,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1249,
+        "secteur": "RH_Management",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1250,
+        "secteur": "RH_Management",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1251,
+        "secteur": "TIC_Digital",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1252,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1253,
+        "secteur": "Education_Formation",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1254,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1255,
+        "secteur": "RH_Management",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1256,
+        "secteur": "Agriculture_Agroalimentaire",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1257,
+        "secteur": "Education_Formation",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1258,
+        "secteur": "Agriculture_Agroalimentaire",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 1259,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1260,
+        "secteur": "TIC_Digital",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1262,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1264,
+        "secteur": "Marketing_Commercial",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 1265,
+        "secteur": "Logistique_Transport",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 1266,
+        "secteur": "Logistique_Transport",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1267,
+        "secteur": "Ingenierie_Technique",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1268,
+        "secteur": "RH_Management",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 1269,
+        "secteur": "Marketing_Commercial",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1272,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1273,
+        "secteur": "Finance_Banque",
+        "confidence": 1.0,
+        "title": NaN
+      },
+      {
+        "index": 1276,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 1277,
+        "secteur": "Ingenierie_Technique",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 1278,
+        "secteur": "TIC_Digital",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1279,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 1280,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1281,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1282,
+        "secteur": "TIC_Digital",
+        "confidence": 0.8,
+        "title": NaN
+      },
+      {
+        "index": 1283,
+        "secteur": "TIC_Digital",
+        "confidence": 0.9,
+        "title": NaN
+      },
+      {
+        "index": 1284,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 1285,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1286,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1287,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1288,
+        "secteur": "TIC_Digital",
+        "confidence": 0.4,
+        "title": NaN
+      },
+      {
+        "index": 1289,
+        "secteur": "TIC_Digital",
+        "confidence": 0.4,
+        "title": NaN
+      },
+      {
+        "index": 1290,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1291,
+        "secteur": "TIC_Digital",
+        "confidence": 0.7,
+        "title": NaN
+      },
+      {
+        "index": 1292,
+        "secteur": "TIC_Digital",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1295,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 1296,
+        "secteur": "TIC_Digital",
+        "confidence": 0.5,
+        "title": NaN
+      },
+      {
+        "index": 1297,
+        "secteur": "TIC_Digital",
+        "confidence": 0.4,
+        "title": NaN
+      },
+      {
+        "index": 1307,
+        "secteur": "Ingenierie_Technique",
+        "confidence": 0.6,
+        "title": NaN
+      },
+      {
+        "index": 1312,
+        "secteur": "TIC_Digital",
+        "confidence": 0.4,
+        "title": NaN
+      }
+    ]
+  },
+  "parcours_data": {
+    "Finance_Banque": {
+      "secteur": "Finance Banque",
+      "opportunites_emploi": 12,
+      "parcours_apprentissage": {
+        "niveau_debutant": {
+          "titre": "Initiation au secteur Finance Banque",
+          "competences_prioritaires": [
+            "contrôle de gestion",
+            "analyse",
+            "audit"
+          ],
+          "duree_estimee": "3-6 mois",
+          "objectif": "Acquérir les bases pour postuler aux emplois entry-level"
+        },
+        "niveau_intermediaire": {
+          "titre": "Spécialisation Finance Banque",
+          "competences_prioritaires": [
+            "trésorerie",
+            "organisation",
+            "travail en équipe",
+            "sage"
+          ],
+          "duree_estimee": "6-12 mois",
+          "objectif": "Développer une expertise pour des postes à responsabilités"
+        },
+        "niveau_avance": {
+          "titre": "Expertise Finance Banque",
+          "competences_prioritaires": [
+            "leadership"
+          ],
+          "duree_estimee": "12+ mois",
+          "objectif": "Maîtriser les compétences rares et spécialisées"
+        }
+      },
+      "competences_transversales": [
+        "Communication",
+        "Travail en équipe",
+        "Résolution de problèmes",
+        "Adaptabilité",
+        "Gestion du temps"
+      ],
+      "conseils_apprentissage": [
+        "Maîtriser Excel et les fonctions avancées (tableaux croisés, VBA)",
+        "Comprendre les principes comptables et les normes IFRS",
+        "Se former aux outils ERP comme SAP ou Sage",
+        "Développer une forte culture du chiffre et de la précision",
+        "Suivre l'actualité économique et financière"
+      ],
+      "ressources_recommandees": {
+        "formations_en_ligne": [
+          "Coursera Financial Markets",
+          "Khan Academy (Finance)",
+          "edX Accounting Courses",
+          "LinkedIn Learning (Excel)"
+        ],
+        "certifications": [
+          "Certification SAP",
+          "CPA (Certified Public Accountant)",
+          "Certification Sage",
+          "Microsoft Excel Expert"
+        ],
+        "pratique": [
+          "Stages en cabinets comptables",
+          "Bénévolat pour des PME",
+          "Simulation de gestion financière",
+          "Analyse de cas d'entreprises"
+        ]
+      }
+    },
+    "Ingenierie_Technique": {
+      "secteur": "Ingenierie Technique",
+      "opportunites_emploi": 15,
+      "parcours_apprentissage": {
+        "niveau_debutant": {
+          "titre": "Initiation au secteur Ingenierie Technique",
+          "competences_prioritaires": [],
+          "duree_estimee": "3-6 mois",
+          "objectif": "Acquérir les bases pour postuler aux emplois entry-level"
+        },
+        "niveau_intermediaire": {
+          "titre": "Spécialisation Ingenierie Technique",
+          "competences_prioritaires": [],
+          "duree_estimee": "6-12 mois",
+          "objectif": "Développer une expertise pour des postes à responsabilités"
+        },
+        "niveau_avance": {
+          "titre": "Expertise Ingenierie Technique",
+          "competences_prioritaires": [
+            "travail en équipe"
+          ],
+          "duree_estimee": "12+ mois",
+          "objectif": "Maîtriser les compétences rares et spécialisées"
+        }
+      },
+      "competences_transversales": [
+        "Communication",
+        "Travail en équipe",
+        "Résolution de problèmes",
+        "Adaptabilité",
+        "Gestion du temps"
+      ],
+      "conseils_apprentissage": [
+        "Identifier les leaders du secteur et suivre leurs pratiques",
+        "Participer à des formations continues et des certifications",
+        "Développer un réseau professionnel dans le secteur",
+        "Rester à jour avec les évolutions du marché",
+        "Pratiquer régulièrement pour maintenir ses compétences"
+      ],
+      "ressources_recommandees": {
+        "formations_en_ligne": [
+          "Coursera",
+          "Udemy",
+          "LinkedIn Learning"
+        ],
+        "certifications": [
+          "Certifications professionnelles du secteur"
+        ],
+        "pratique": [
+          "Stages",
+          "Projets personnels",
+          "Bénévolat"
+        ]
+      }
+    },
+    "Education_Formation": {
+      "secteur": "Education Formation",
+      "opportunites_emploi": 15,
+      "parcours_apprentissage": {
+        "niveau_debutant": {
+          "titre": "Initiation au secteur Education Formation",
+          "competences_prioritaires": [],
+          "duree_estimee": "3-6 mois",
+          "objectif": "Acquérir les bases pour postuler aux emplois entry-level"
+        },
+        "niveau_intermediaire": {
+          "titre": "Spécialisation Education Formation",
+          "competences_prioritaires": [
+            "travail en équipe",
+            "évaluation"
+          ],
+          "duree_estimee": "6-12 mois",
+          "objectif": "Développer une expertise pour des postes à responsabilités"
+        },
+        "niveau_avance": {
+          "titre": "Expertise Education Formation",
+          "competences_prioritaires": [
+            "organisation",
+            "communication"
+          ],
+          "duree_estimee": "12+ mois",
+          "objectif": "Maîtriser les compétences rares et spécialisées"
+        }
+      },
+      "competences_transversales": [
+        "Communication",
+        "Travail en équipe",
+        "Résolution de problèmes",
+        "Adaptabilité",
+        "Gestion du temps"
+      ],
+      "conseils_apprentissage": [
+        "Identifier les leaders du secteur et suivre leurs pratiques",
+        "Participer à des formations continues et des certifications",
+        "Développer un réseau professionnel dans le secteur",
+        "Rester à jour avec les évolutions du marché",
+        "Pratiquer régulièrement pour maintenir ses compétences"
+      ],
+      "ressources_recommandees": {
+        "formations_en_ligne": [
+          "Coursera",
+          "Udemy",
+          "LinkedIn Learning"
+        ],
+        "certifications": [
+          "Certifications professionnelles du secteur"
+        ],
+        "pratique": [
+          "Stages",
+          "Projets personnels",
+          "Bénévolat"
+        ]
+      }
+    },
+    "RH_Management": {
+      "secteur": "RH Management",
+      "opportunites_emploi": 885,
+      "parcours_apprentissage": {
+        "niveau_debutant": {
+          "titre": "Initiation au secteur RH Management",
+          "competences_prioritaires": [
+            "formation",
+            "leadership"
+          ],
+          "duree_estimee": "3-6 mois",
+          "objectif": "Acquérir les bases pour postuler aux emplois entry-level"
+        },
+        "niveau_intermediaire": {
+          "titre": "Spécialisation RH Management",
+          "competences_prioritaires": [],
+          "duree_estimee": "6-12 mois",
+          "objectif": "Développer une expertise pour des postes à responsabilités"
+        },
+        "niveau_avance": {
+          "titre": "Expertise RH Management",
+          "competences_prioritaires": [
+            "communication",
+            "recrutement",
+            "travail en équipe",
+            "organisation",
+            "excel"
+          ],
+          "duree_estimee": "12+ mois",
+          "objectif": "Maîtriser les compétences rares et spécialisées"
+        }
+      },
+      "competences_transversales": [
+        "Communication",
+        "Travail en équipe",
+        "Résolution de problèmes",
+        "Adaptabilité",
+        "Gestion du temps"
+      ],
+      "conseils_apprentissage": [
+        "Identifier les leaders du secteur et suivre leurs pratiques",
+        "Participer à des formations continues et des certifications",
+        "Développer un réseau professionnel dans le secteur",
+        "Rester à jour avec les évolutions du marché",
+        "Pratiquer régulièrement pour maintenir ses compétences"
+      ],
+      "ressources_recommandees": {
+        "formations_en_ligne": [
+          "Coursera",
+          "Udemy",
+          "LinkedIn Learning"
+        ],
+        "certifications": [
+          "Certifications professionnelles du secteur"
+        ],
+        "pratique": [
+          "Stages",
+          "Projets personnels",
+          "Bénévolat"
+        ]
+      }
+    },
+    "TIC_Digital": {
+      "secteur": "TIC Digital",
+      "opportunites_emploi": 145,
+      "parcours_apprentissage": {
+        "niveau_debutant": {
+          "titre": "Initiation au secteur TIC Digital",
+          "competences_prioritaires": [],
+          "duree_estimee": "3-6 mois",
+          "objectif": "Acquérir les bases pour postuler aux emplois entry-level"
+        },
+        "niveau_intermediaire": {
+          "titre": "Spécialisation TIC Digital",
+          "competences_prioritaires": [
+            "rest",
+            "leadership",
+            "travail en équipe"
+          ],
+          "duree_estimee": "6-12 mois",
+          "objectif": "Développer une expertise pour des postes à responsabilités"
+        },
+        "niveau_avance": {
+          "titre": "Expertise TIC Digital",
+          "competences_prioritaires": [
+            "api rest",
+            "java",
+            "javascript",
+            "api",
+            "git"
+          ],
+          "duree_estimee": "12+ mois",
+          "objectif": "Maîtriser les compétences rares et spécialisées"
+        }
+      },
+      "competences_transversales": [
+        "Communication",
+        "Travail en équipe",
+        "Résolution de problèmes",
+        "Adaptabilité",
+        "Gestion du temps"
+      ],
+      "conseils_apprentissage": [
+        "Commencer par un langage de programmation (Python recommandé)",
+        "Pratiquer sur des projets personnels et les publier sur GitHub",
+        "Suivre les tendances technologiques et les nouvelles frameworks",
+        "Participer à des communautés de développeurs locales",
+        "Créer un portfolio en ligne pour démontrer vos compétences"
+      ],
+      "ressources_recommandees": {
+        "formations_en_ligne": [
+          "Codecademy (Python, JavaScript)",
+          "freeCodeCamp (développement web)",
+          "Coursera (Computer Science)",
+          "YouTube (tutoriels spécifiques)"
+        ],
+        "certifications": [
+          "AWS Cloud Practitioner",
+          "Google Developer Certification",
+          "Microsoft Azure Fundamentals",
+          "Oracle Java Certification"
+        ],
+        "pratique": [
+          "GitHub (projets personnels)",
+          "HackerRank (exercices de programmation)",
+          "Kaggle (projets data science)",
+          "Stack Overflow (communauté d'aide)"
+        ]
+      }
+    },
+    "Marketing_Commercial": {
+      "secteur": "Marketing Commercial",
+      "opportunites_emploi": 47,
+      "parcours_apprentissage": {
+        "niveau_debutant": {
+          "titre": "Initiation au secteur Marketing Commercial",
+          "competences_prioritaires": [
+            "communication",
+            "leadership"
+          ],
+          "duree_estimee": "3-6 mois",
+          "objectif": "Acquérir les bases pour postuler aux emplois entry-level"
+        },
+        "niveau_intermediaire": {
+          "titre": "Spécialisation Marketing Commercial",
+          "competences_prioritaires": [
+            "sem"
+          ],
+          "duree_estimee": "6-12 mois",
+          "objectif": "Développer une expertise pour des postes à responsabilités"
+        },
+        "niveau_avance": {
+          "titre": "Expertise Marketing Commercial",
+          "competences_prioritaires": [
+            "travail en équipe",
+            "analyse",
+            "rigueur",
+            "négociation",
+            "organisation"
+          ],
+          "duree_estimee": "12+ mois",
+          "objectif": "Maîtriser les compétences rares et spécialisées"
+        }
+      },
+      "competences_transversales": [
+        "Communication",
+        "Travail en équipe",
+        "Résolution de problèmes",
+        "Adaptabilité",
+        "Gestion du temps"
+      ],
+      "conseils_apprentissage": [
+        "Apprendre le marketing digital et les réseaux sociaux",
+        "Pratiquer la création de contenu (texte, visuel, vidéo)",
+        "Maîtriser Google Analytics et Google Ads",
+        "Développer ses compétences en négociation et vente",
+        "Comprendre le comportement du consommateur togolais"
+      ],
+      "ressources_recommandees": {
+        "formations_en_ligne": [
+          "Coursera",
+          "Udemy",
+          "LinkedIn Learning"
+        ],
+        "certifications": [
+          "Certifications professionnelles du secteur"
+        ],
+        "pratique": [
+          "Stages",
+          "Projets personnels",
+          "Bénévolat"
+        ]
+      }
+    },
+    "Agriculture_Agroalimentaire": {
+      "secteur": "Agriculture Agroalimentaire",
+      "opportunites_emploi": 7,
+      "parcours_apprentissage": {
+        "niveau_debutant": {
+          "titre": "Initiation au secteur Agriculture Agroalimentaire",
+          "competences_prioritaires": [],
+          "duree_estimee": "3-6 mois",
+          "objectif": "Acquérir les bases pour postuler aux emplois entry-level"
+        },
+        "niveau_intermediaire": {
+          "titre": "Spécialisation Agriculture Agroalimentaire",
+          "competences_prioritaires": [],
+          "duree_estimee": "6-12 mois",
+          "objectif": "Développer une expertise pour des postes à responsabilités"
+        },
+        "niveau_avance": {
+          "titre": "Expertise Agriculture Agroalimentaire",
+          "competences_prioritaires": [
+            "élevage",
+            "organisation"
+          ],
+          "duree_estimee": "12+ mois",
+          "objectif": "Maîtriser les compétences rares et spécialisées"
+        }
+      },
+      "competences_transversales": [
+        "Communication",
+        "Travail en équipe",
+        "Résolution de problèmes",
+        "Adaptabilité",
+        "Gestion du temps"
+      ],
+      "conseils_apprentissage": [
+        "Identifier les leaders du secteur et suivre leurs pratiques",
+        "Participer à des formations continues et des certifications",
+        "Développer un réseau professionnel dans le secteur",
+        "Rester à jour avec les évolutions du marché",
+        "Pratiquer régulièrement pour maintenir ses compétences"
+      ],
+      "ressources_recommandees": {
+        "formations_en_ligne": [
+          "Coursera",
+          "Udemy",
+          "LinkedIn Learning"
+        ],
+        "certifications": [
+          "Certifications professionnelles du secteur"
+        ],
+        "pratique": [
+          "Stages",
+          "Projets personnels",
+          "Bénévolat"
+        ]
+      }
+    },
+    "Logistique_Transport": {
+      "secteur": "Logistique Transport",
+      "opportunites_emploi": 6,
+      "parcours_apprentissage": {
+        "niveau_debutant": {
+          "titre": "Initiation au secteur Logistique Transport",
+          "competences_prioritaires": [
+            "travail en équipe",
+            "organisation"
+          ],
+          "duree_estimee": "3-6 mois",
+          "objectif": "Acquérir les bases pour postuler aux emplois entry-level"
+        },
+        "niveau_intermediaire": {
+          "titre": "Spécialisation Logistique Transport",
+          "competences_prioritaires": [],
+          "duree_estimee": "6-12 mois",
+          "objectif": "Développer une expertise pour des postes à responsabilités"
+        },
+        "niveau_avance": {
+          "titre": "Expertise Logistique Transport",
+          "competences_prioritaires": [],
+          "duree_estimee": "12+ mois",
+          "objectif": "Maîtriser les compétences rares et spécialisées"
+        }
+      },
+      "competences_transversales": [
+        "Communication",
+        "Travail en équipe",
+        "Résolution de problèmes",
+        "Adaptabilité",
+        "Gestion du temps"
+      ],
+      "conseils_apprentissage": [
+        "Identifier les leaders du secteur et suivre leurs pratiques",
+        "Participer à des formations continues et des certifications",
+        "Développer un réseau professionnel dans le secteur",
+        "Rester à jour avec les évolutions du marché",
+        "Pratiquer régulièrement pour maintenir ses compétences"
+      ],
+      "ressources_recommandees": {
+        "formations_en_ligne": [
+          "Coursera",
+          "Udemy",
+          "LinkedIn Learning"
+        ],
+        "certifications": [
+          "Certifications professionnelles du secteur"
+        ],
+        "pratique": [
+          "Stages",
+          "Projets personnels",
+          "Bénévolat"
+        ]
+      }
+    }
+  },
+  "generation_date": "2025-09-25T11:02:39.392607"
+}

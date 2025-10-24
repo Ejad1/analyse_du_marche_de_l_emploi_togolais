@@ -1,0 +1,898 @@
+{
+  "statistics": {
+    "total_offres": 1811,
+    "sources_actives": 6,
+    "sites_details": {
+      "www.emploi.tg": 125,
+      "www.emploitogo.info": 3,
+      "emploi_tg_offres": 85,
+      "offres_emploi": 624,
+      "offres_emploi_normalise": 487,
+      "offres_secteur": 487
+    },
+    "columns_analysis": {
+      "id": {
+        "type": "categorical",
+        "unique_count": 127,
+        "top_values": {
+          "www.emploi.tg_Formateur__Machines___Coudre_Industrielles__H_F_UP": 2,
+          "www.emploi.tg_Charg__e__de_Gestion_Administrative_et_Financi_re_": 1,
+          "www.emploi.tg_Stagiaire_en_Ressources_Humaines_MAJOREL": 1,
+          "www.emploi.tg_Technicien_Sup_rieur_pour_l_Hygi_ne_et_Maintenance": 1,
+          "www.emploi.tg_Charg__de_Relation_Client_H_F_ENXIOM": 1,
+          "www.emploi.tg_P_tissier_H_F_JET_CAF_": 1,
+          "www.emploi.tg_Contr_leur_de_Gestion_Exp_riment__OIGH": 1,
+          "www.emploi.tg_Enseignant_e__KELISE_GROUP": 1,
+          "www.emploi.tg_Manager_Boulangerie_P_tisserie_JET_CAF_": 1,
+          "www.emploi.tg_Stagiaire_Assistant__e__Communication_HALSA_INTERN": 1
+        },
+        "null_count": 1683
+      },
+      "title": {
+        "type": "categorical",
+        "unique_count": 126,
+        "top_values": {
+          "Enseignant(e)": 2,
+          "Formateur (Machines à Coudre Industrielles) H/F": 2,
+          "Contrôleur de Gestion Expérimenté": 1,
+          "Technicien Supérieur pour l´Hygiène et Maintenance des Équipements": 1,
+          "Chargé de Relation Client H/F": 1,
+          "Stagiaire en Ressources Humaines": 1,
+          "Pâtissier H/F": 1,
+          "Vendeur(euse) en Boulangerie-Pâtisserie H/F": 1,
+          "Manager Boulangerie Pâtisserie": 1,
+          "Stagiaire Assistant (e) Communication": 1
+        },
+        "null_count": 1683
+      },
+      "company": {
+        "type": "categorical",
+        "unique_count": 56,
+        "top_values": {
+          "AFRICASHORE": 42,
+          "PALMA TALENTS": 5,
+          "JOBRELAIS": 4,
+          "OASIS BUSINESS CONSULTING": 4,
+          "2N MULTI SERVICE": 3,
+          "JET CAFÉ": 3,
+          "UPRIGHT PARTNERS": 3,
+          "AVENIR-TOGO": 3,
+          "AGENCE DE TRANSFORMATION AGRICOLE (ATA)": 3,
+          "KNOWBRIDGE UNIVERSITY INSTITUTE": 2
+        },
+        "null_count": 1684
+      },
+      "location": {
+        "type": "categorical",
+        "unique_count": 66,
+        "top_values": {
+          "Lomé": 54,
+          "Adétikopé": 3,
+          "Déploiement En Milieu Rural": 3,
+          "Togo": 2,
+          "Sokodé": 2,
+          "Novissi": 2,
+          "Agou": 1,
+          "Cité Millénium": 1,
+          "Fontenay-sous-Bois": 1,
+          "Chargé de Relation Client H/F": 1
+        },
+        "null_count": 1685
+      },
+      "date": {
+        "type": "categorical",
+        "unique_count": 4,
+        "top_values": {
+          "22.09.2025": 71,
+          "03.09.2025": 42,
+          "03.10.2025": 10,
+          "23.09.2025": 2
+        },
+        "null_count": 1686
+      },
+      "contract_type": {
+        "type": "categorical",
+        "unique_count": 26,
+        "top_values": {
+          "Contrat proposé\n                             :CDI, CDD & Freelance": 36,
+          "Contrat proposé\n                             :CDD": 28,
+          "Contrat proposé\n                             :CDI & CDD": 11,
+          "Contrat proposé\n                             :CDI": 9,
+          "Contrat proposé\n                             :Stage": 6,
+          "Contrat proposé\n                             :CDI & Freelance": 6,
+          "Contrat proposé\n                             :CDI, CDD & Stage": 3,
+          "Contrat proposé\n                             :CDI, CDD & Temps partiel": 3,
+          "Contrat proposé\n                             :CDD & Stage": 2,
+          "Contrat proposé\n                             :Alternance": 2
+        },
+        "null_count": 1684
+      },
+      "description": {
+        "type": "categorical",
+        "unique_count": 157,
+        "top_values": {
+          "Programme d’immersion des jeunes diplômés dans les Institutions et Agences de la Communauté Economique Des Etats de l’Afrique de l’Ouest Rejoignez l’élite des jeunes professionnels africains et contribuez à façonner l’avenir de l’intégration régionale en Afrique de l’Ouest Travaillez sur des projets qui transforment l’Afrique de l’Ouest et influencent 400 millions de vies Intégrez un réseau exclusif de leaders, diplomates et experts de renommée internationale Formations avancées, mentorat personnalisé et opportunités de leadership dans un cadre prestigieux CARE International recrute-01/09/2025 (03 postes)": 932,
+          "We are looking for a Head of Finance. Mission Statement : Responsible for the full financial, accounting and cost control function at plant level. As a strategic business partner, they provide reliable financial information, ensure compliance, and drive profitability through efficient financial operations, supporting local and corporate decision-making. Key Responsibilities : Financial Accounting & Reporting Supervise statutory and group financial reporting under local GAAP and IFRS. Ensure accurate monthly, quarterly and year-end closings. Coordinate external audits and ensure audit readiness. Provide insightful financial analysis for management decision-making. Financial Planning & Control...": 3,
+          "OSEKOO , cabinet tech spécialisé dans l’IA, la connectivité et les solutions embarquées, lance un nouveau projet fintech ambitieux : une solution de paiement sans contact liée au mobile money. Dans ce cadre, nous recherchons 1 à 2 Développeurs Fullstack autonomes et rigoureux pour développer une architecture complète (mobile + backend). Objectif du projet Concevoir une solution de paiement NFC complète, incluant : Une application mobile cross-platform (React Native ou Flutter) Lecture et encodage de cartes NFC Transactions commerçants sécurisées Un backend Python (Flask ou FastAPI) avec base de données PostgreSQL Gestion des commerçants, cartes, transactions API sécurisée avec authentification et cryptage...": 3,
+          "Un important cabinet international, reconnu pour son expertise dans les domaines de l’audit et du conseil, recherche pour ses bureaux de Lomé des Auditeurs Juniors dans le cadre du renforcement de ses équipes. Ce cabinet intervient auprès d’une clientèle diversifiée, nationale, régionale et internationale, et propose un environnement stimulant propice à l’apprentissage et à l’évolution professionnelle. Missions principales En rejoignant les équipes d’audit, vous participerez à des missions variées telles que : Audit légal (commissariat aux comptes) de sociétés et groupes selon divers référentiels : IFRS, US GAAP, SYSCOHADA, SYCEBNL, PCB, CIMA ; Audit contractuel et missions spéciales (...": 3,
+          "Nous recherchons des Couturiers /Couturières H/F pour notre atelier de confection de vêtements sur mesure. Missions : Réaliser des vêtements sur mesure pour femme dans tous les styles Effectuer les prises de mesures et les essayages Adapter les modèles aux morphologies diverses Assurer la qualité des finitions Participer à la formation des couturiers moins expérimentés (pour le poste expert) Pour postuler, merci de constituer un dossier comprenant : CV détaillant votre expérience en couture Lettre de motivation Portfolio ou photos de vos réalisations Copie de vos diplômes/certifications en couture Références professionnelles": 3,
+          "L’Organisation de la Charité pour un Développement Intégral (OCDI/Caritas Togo) est la structure sociale de la Conférence des Évêques du Togo. Elle œuvre pour la promotion de la dignité humaine, la justice sociale et le développement intégral des populations vulnérables, conformément aux valeurs de la Doctrine sociale de l’Église. Dans le souci de renforcer son équipe technique et d’assurer une gestion efficace, efficiente et axée sur les résultats de ses projets et programmes, l’OCDI/Caritas Togo lance un appel à candidature pour le recrutement d’un(e) Chargé de Suivi Évaluation Redevabilité et Apprentissage (H/F) . Zone d’intervention directe : Togo Durée du poste :...": 3,
+          "Nous cherchons un jeune Cuisinier(ère) pour une Cantine Scolaire (environ 150 enfants) dans la zone d'Adétikopé. Les enfants ont besoin de repas à midi 3 jours par semaine. Les week-end on peut transformer la cantine en bar ou en restaurant.": 3,
+          "Nous cherchons 2 Enseignants(es) pour notre petit collège privé dans la zone d'Adétikopé.pour les matières maths /chimie et anglais.": 3,
+          "We are looking for a Human Resources Director. Overall mission : To design, implement and lead the full HR strategy for the plant, aligned with business priorities. The HR Director oversees the full employee lifecycle, from recruitment to retention, social dialogue, legal compliance, talent development and operational HR performance, with a strong focus on proximity and efficiency. Key Responsibilities : HR Strategy & Governance Define and deploy the HR roadmap aligned with corporate strategy. Structure HR policies, processes and governance at the plant level. Lead change management and organizational transformation initiatives. Talent Acquisition Design and lead the recruitment strategy for...": 3,
+          "We are looking for KOTLIN Developer profiles / CVs to pass on to our clients for their future recruitment campaigns. Mission: Working directly with developers and product managers to conceptualize, build, test and release products. Carefully evaluate the technical trade-offs of every decision. Work on bug fixing and improving application performance. Deliver quality code in an efficient manner. Continuously discover, evaluate, and implement new technologies to maximize development efficiency. Optimizing performance for the apps and keep up to date on the latest industry trends in the mobile technologies. Collaborating with UI and UX Designers, as well as Software Testers, to...": 3
+        },
+        "null_count": 601
+      },
+      "job_link": {
+        "type": "categorical",
+        "unique_count": 125,
+        "top_values": {
+          "https://www.emploi.tg/offre-emploi-togo/stagiaire-ressources-humaines-agou-332676": 1,
+          "https://www.emploi.tg/offre-emploi-togo/chargee-gestion-administrative-financiere-caf-lome-337960": 1,
+          "https://www.emploi.tg/offre-emploi-togo/controleur-gestion-experimente-lome-50665": 1,
+          "https://www.emploi.tg/offre-emploi-togo/technicien-hospitalier-hygiene-assainissement-equipements-50804": 1,
+          "https://www.emploi.tg/offre-emploi-togo/charge-relation-client-hf-209529": 1,
+          "https://www.emploi.tg/offre-emploi-togo/patissier-hf-cite-millenium-222420": 1,
+          "https://www.emploi.tg/offre-emploi-togo/vendeureuse-boulangerie-patisserie-hf-novissi-251545": 1,
+          "https://www.emploi.tg/offre-emploi-togo/enseignant-hf-lome-270453": 1,
+          "https://www.emploi.tg/offre-emploi-togo/manager-boulangerie-patisserie-novissi-285413": 1,
+          "https://www.emploi.tg/offre-emploi-togo/stagiaire-assistant-e-communication-lome-306906": 1
+        },
+        "null_count": 1686
+      },
+      "source_site": {
+        "type": "categorical",
+        "unique_count": 5,
+        "top_values": {
+          "Emploitogo.info": 932,
+          "Emploi.tg": 150,
+          "www.emploi.tg": 125,
+          "GoAfricaOnline.com": 29,
+          "www.emploitogo.info": 3
+        },
+        "null_count": 572
+      },
+      "scraped_date": {
+        "type": "categorical",
+        "unique_count": 11,
+        "top_values": {
+          "2025-09-23 20:53:07": 25,
+          "2025-09-23 20:53:16": 25,
+          "2025-09-23 20:53:23": 25,
+          "2025-09-23 20:53:33": 25,
+          "2025-09-23 20:53:39": 15,
+          "2025-10-03 19:05:43": 8,
+          "2025-10-03 19:05:27": 1,
+          "2025-10-03 19:05:50": 1,
+          "2025-09-23 21:12:10": 1,
+          "2025-09-23 21:26:55": 1
+        },
+        "null_count": 1683
+      },
+      "Titre du poste": {
+        "type": "categorical",
+        "unique_count": 85,
+        "top_values": {
+          "Conseiller Clientèle Bilingue": 1,
+          "Gestion D´un Projet Social": 1,
+          "Chargé de Relation Client H/F": 1,
+          "Stagiaire Assistante Administrative et Comptable": 1,
+          "Cuisinier (H/F)": 1,
+          "Gérant d´Établissement Hôtelier": 1,
+          "Responsable de Vente (H/F)": 1,
+          "Commercial Terrain": 1,
+          "Comptable Expérimenté(e)": 1,
+          "C𝐨𝐢𝐟𝐟𝐞𝐮𝐫 (𝐇/𝐅)": 1
+        },
+        "null_count": 1726
+      },
+      "Entreprise": {
+        "type": "categorical",
+        "unique_count": 27,
+        "top_values": {
+          "AFRICASHORE": 42,
+          "JOBRELAIS": 5,
+          "AVENIR-TOGO": 3,
+          "KNOWBRIDGE UNIVERSITY INSTITUTE": 3,
+          "AGENCE DE TRANSFORMATION AGRICOLE (ATA)": 3,
+          "ROOTS TECHNOLOGIES": 2,
+          "FALCON CONSULTING INTERNATIONAL": 2,
+          "BIZ4D": 2,
+          "Conseils Réunis": 2,
+          "TONG'MEI": 2
+        },
+        "null_count": 1726
+      },
+      "Lieu": {
+        "type": "categorical",
+        "unique_count": 14,
+        "top_values": {
+          "Non spécifié": 43,
+          "Lomé": 21,
+          "Sokodé": 3,
+          "Déploiement En Milieu Rural": 3,
+          "Adétikopé": 3,
+          "Grand Popo": 2,
+          "Togo": 2,
+          "Remote": 2,
+          "Zone Adétikopé": 1,
+          "Lomé (Togo)": 1
+        },
+        "null_count": 1726
+      },
+      "Description": {
+        "type": "categorical",
+        "unique_count": 85,
+        "top_values": {
+          "Nous sommes à  la recherche des  Chargés de Clientèle Anglophone.   Rattaché au Responsable du Groupe, le  Chargé de Clientèle Bilingue  est amené à répondre aux demandes d’informations, de renseignements ou de réclamations des clients. Énergique, il se doit toujours d'être souriant, aimable et dynamique. Le chargé de clientèle doit avoir le sens de l’écoute pour comprendre et résoudre les problèmes posés par ses interlocuteurs dans un délai raisonnable.  Dès votre premier jour d’intégration au sein de l’entreprise, un accompagnement permanent vous sera octroyé. Une formation vous sera dispensée afin de vous apprendre les rudiments du métier et vous doter des compétences techniques...": 1,
+          "Il s'agit de la gestion d'un projet social qui est en cours de se développer.": 1,
+          "Nous sommes à la recherche d'un  Chargé de Relation Client H/F .      Missions   :   Accueillir et conseiller les clients par téléphone  Vendre des produits et/ou services par téléphone.     Nous offrons   :   Une expérience humaine sur une intégration avec une formation solide  Une mission porteuse de valeurs et de sens au quotidien.     Nous proposons  :    Un cadre de travail agréable et convivial, sur un plateau à taille humaine  Une formation alliant théorie et pratique avec un formateur dédié  Un accompagnement régulier par votre manager et les équipes qualité  Un manager dédié qui sera à votre écoute est prêt à s’investir avec vous  De nombreux challenges et animations sur le plateau...": 1,
+          "Nous sommes à la recherche d'une  Stagiaire Assistante Administrative et Comptable.    Missions  :   Assurer la gestion du secrétariat permanent et les agendas du directeur  Tenue de caisse  Élaboration de budget  Classement de dossiers  Assurer toutes tâches administratives et assiste son responsable hiérarchique au quotidien.": 1,
+          "Nous sommes à la recherche d'un  Cuisinier (H/F).    Mission principale   Sous la supervision du Gérant, le Cuisinier (H/F) aura pour missions d’assurer la préparation quotidienne des repas pour les clients de l’établissement, de concevoir des menus variés mettant en valeur la cuisine européenne et africaine, et de veiller à la qualité, à l’hygiène et à la présentation des plats servis dans le cadre des activités de restauration (bar, séminaires, petits déjeuners, etc.).   Activités principales    Élaborer et préparer des plats européens et africains variés.  Concevoir des menus adaptés aux différentes clientèles : résidents de l’hôtel, clients du bar sous paillote, séminaires ou banquets.  Gérer...": 1,
+          "Nous sommes à la recherche d'un  Gérant d’Établissement Hôtelier.    Mission principale :   Sous la supervision du Promoteur, le Gérant (H/F) aura pour missions de garantir le bon fonctionnement quotidien de l’établissement, d’assurer la performance économique, organisationnelle et humaine de la structure, de développer des stratégies pour renforcer la rentabilité et la qualité de service et de veiller au respect des normes de sécurité, d’hygiène et de qualité.   Activités principales :    Superviser les opérations journalières de l’établissement.  Gérer les ressources humaines (recrutement, formation, encadrement du personnel).  Élaborer et exécuter des stratégies commerciales adaptées....": 1,
+          "Nous sommes à la recherche d'un  Responsable de Vente (H/F).    Missions :   Le/la titulaire du poste sera chargé.e de :   Mettre en œuvre la politique commerciale définie par la direction ;  Identifier de nouveaux clients (entreprises, professionnels, particuliers) ;  Gérer et développer un portefeuille client (B2B/B2C) ;  Proposer des offres adaptées et personnalisées (location longue durée, assurances, options, etc.) ;  Encadrer l’équipe de vente (agents de comptoir, commerciaux, etc.) ;  Former et motiver les collaborateurs ;  Organiser les plannings, répartir les tâches et suivre les performances individuelles ;  Suivre les objectifs de vente et les indicateurs de...": 1,
+          "Ezo Education est une entreprise spécialisée dans le développement de solutions numériques dédiées à l’éducation. Engagée dans la transformation pédagogique par le numérique, elle œuvre pour faciliter l’accès à une éducation de qualité, accessible à tous, partout au Togo et à tout moment, en mettant à disposition des outils modernes et adaptés aux besoins des élèves, des enseignants et des établissements scolaires. Depuis sa création, Ezo Education a développé Zo'One, une application éducative novatrice qui vise à accompagner les élèves vers la réussite scolaire grâce à des contenus de cours de qualité, interactifs et une interface intuitive. L’entreprise s’appuie sur une équipe dynamique et...": 1,
+          "Recrutement pour le compte d’une fintech basée à Lomé   Dans le cadre de la croissance de ses activités,  notre client, une entreprise innovante évoluant dans le secteur de la fintech à Lomé , recherche un(e)  Comptable Expérimenté(e) , dynamique, rigoureux(se) et orienté(e) résultats, pour renforcer son équipe administrative et financière.      Objectif et mission principale du poste :   Le ou la comptable expérimenté(e) aura pour mission  d’assurer la bonne tenue de la comptabilité de l’entreprise, de garantir la conformité fiscale et financière, et de participer activement à l’élaboration et à la gestion du budget . En tant qu’élément clé du département financier, il ou elle contribuera à l...": 1,
+          "Nous sommes à la recherche d’un 𝐅𝐨𝐫𝐦𝐚𝐭𝐞𝐮𝐫 C𝐨𝐢𝐟𝐟𝐞𝐮𝐫 𝐩𝐨𝐮𝐫 H𝐨𝐦𝐦𝐞 (𝐇/𝐅).    𝐌𝐢𝐬𝐬𝐢𝐨𝐧𝐬 𝐩𝐫𝐢𝐧𝐜𝐢𝐩𝐚𝐥𝐞𝐬 :    -Encadrer des apprenants en coiffure pour hommes (débutants et confirmés)      -Enseigner les techniques de coupe, taille de barbe, visagisme et hygiène      -Assurer le suivi pédagogique et évaluer les progrès      -Transmettre les bonnes pratiques professionnelles (relation client, gestion du poste de travail)      -Préparer les apprenants à l’intégration professionnelle ou à la création d’activité": 1
+        },
+        "null_count": 1726
+      },
+      "Niveau d´études requis": {
+        "type": "categorical",
+        "unique_count": 16,
+        "top_values": {
+          "Bac+3": 43,
+          "Bac+3, Bac+4 & Bac+5 et plus": 9,
+          "Bac+4 & Bac+5 et plus": 5,
+          "Bac+2, Bac+3, Bac+4 & Bac+5 et plus": 4,
+          "Bac+5 et plus": 4,
+          "Bac+2 & Bac+3": 3,
+          "Bac, Bac+1, Bac+2, Bac+3, Bac+4 & Bac+5 et plus": 3,
+          "Qualification avant bac, Bac, Bac+1, Bac+2, Bac+3, Bac+4 & Bac+5 et plus": 3,
+          "Bac+1, Bac+2 & Bac+3": 2,
+          "Bac, Bac+1, Bac+2 & Bac+3": 2
+        },
+        "null_count": 1726
+      },
+      "Niveau d'expérience": {
+        "type": "categorical",
+        "unique_count": 10,
+        "top_values": {
+          "Expérience entre 5 ans et 10 ans": 37,
+          "Expérience entre 2 ans et 5 ans": 12,
+          "Expérience entre 2 ans et 5 ans et plus": 8,
+          "Etudiant, jeune diplômé et plus": 7,
+          "Débutant < 2 ans et plus": 7,
+          "Expérience entre 5 ans et 10 ans & Expérience > 10 ans": 5,
+          "Etudiant, jeune diplômé & Débutant < 2 ans": 4,
+          "Expérience > 10 ans": 3,
+          "Débutant < 2 ans": 1,
+          "Débutant < 2 ans & Expérience entre 2 ans et 5 ans": 1
+        },
+        "null_count": 1726
+      },
+      "Contrat proposé": {
+        "type": "categorical",
+        "unique_count": 15,
+        "top_values": {
+          "CDI, CDD & Freelance": 36,
+          "CDD": 13,
+          "CDI & CDD": 12,
+          "CDI & Freelance": 6,
+          "Stage": 3,
+          "CDI & Temps partiel": 3,
+          "CDD & Stage": 2,
+          "Temps partiel": 2,
+          "CDI, CDD & Stage": 2,
+          "Freelance": 1
+        },
+        "null_count": 1726
+      },
+      "Région de": {
+        "type": "categorical",
+        "unique_count": 7,
+        "top_values": {
+          "Atakpamé - Dapaong - Kara - Lomé - Sokodé & International": 42,
+          "Lomé": 27,
+          "Atakpamé - Dapaong - Kara - Lomé & Sokodé": 6,
+          "International": 5,
+          "Lomé & International": 3,
+          "Kara": 1,
+          "Atakpamé & Sokodé": 1
+        },
+        "null_count": 1726
+      },
+      "Compétences clés": {
+        "type": "categorical",
+        "unique_count": 78,
+        "top_values": {
+          "CRM - Vente": 2,
+          "ABAP - SAP": 2,
+          "SAP": 2,
+          "Assistanat - Comptabilité - Comptabilité Financière - Dossiers - Écrits Professionnels - Formation en Informatique - Gestion - Gestion Administrative - Gestion d'Agenda - Rédaction - Rédaction de Comptes-Rendus - Reporting - Reporting Budgétaire - Secrétariat": 1,
+          "Relation Clients - Vente": 1,
+          "Accompagnement - Communication - Formation - Télémarketing - Vente": 1,
+          "Gestion Hôtelière - Tourisme": 1,
+          "CRM - Négociation - Techniques de Vente - Vente": 1,
+          "Formation": 1,
+          "Gestion - Management - Rédaction - SAGE": 1
+        },
+        "null_count": 1730
+      },
+      "Date de publication": {
+        "type": "categorical",
+        "unique_count": 3,
+        "top_values": {
+          "04.06.2025": 42,
+          "15.08.2025": 41,
+          "16.08.2025": 2
+        },
+        "null_count": 1726
+      },
+      "Lien de l'offre": {
+        "type": "categorical",
+        "unique_count": 85,
+        "top_values": {
+          "https://www.emploi.tg/offre-emploi-togo/conseiller-clientele-bilingue-lome-326684": 1,
+          "https://www.emploi.tg/offre-emploi-togo/gestion-projet-social-zone-adetikope-328559": 1,
+          "https://www.emploi.tg/offre-emploi-togo/charge-relation-client-hf-209529": 1,
+          "https://www.emploi.tg/offre-emploi-togo/stagiaire-assistante-administrative-comptable-lome-316243": 1,
+          "https://www.emploi.tg/offre-emploi-togo/cuisinier-hf-grand-popo-323880": 1,
+          "https://www.emploi.tg/offre-emploi-togo/gerant-etablissement-hotelier-grand-popo-324119": 1,
+          "https://www.emploi.tg/offre-emploi-togo/responsable-vente-hf-lome-324142": 1,
+          "https://www.emploi.tg/offre-emploi-togo/commercial-terrain-lome-324824": 1,
+          "https://www.emploi.tg/offre-emploi-togo/comptable-experimentee-lome-324837": 1,
+          "https://www.emploi.tg/offre-emploi-togo/c-lome-325015": 1
+        },
+        "null_count": 1726
+      },
+      "id_unique": {
+        "type": "categorical",
+        "unique_count": 624,
+        "top_values": {
+          "Emploi.tg_249665": 3,
+          "Emploi.tg_249664": 3,
+          "Emploi.tg_249663": 3,
+          "Emploi.tg_249662": 3,
+          "Emploi.tg_249661": 3,
+          "Emploi.tg_249660": 3,
+          "Emploi.tg_249659": 3,
+          "Emploi.tg_249658": 3,
+          "Emploi.tg_249657": 3,
+          "Emploi.tg_249656": 3
+        },
+        "null_count": 213
+      },
+      "titre_poste": {
+        "type": "categorical",
+        "unique_count": 487,
+        "top_values": {
+          "Stagiaire Administratif Niveau BAC-Côte d’Ivoire": 5,
+          "Directeur Technique et Commercial- Assurance IARD- Conakry": 5,
+          "Directeur Général Assurance Vie-Afrique de l’Ouest": 5,
+          "Stagiaire Assistant Communication et Marketing-Mali": 5,
+          "Stagiaire Assistant Informatique et Administratif- Sénégal": 5,
+          "Directeur Général Secteur Agroalimentaire-Togo": 4,
+          "Stagiaire Assistant Comptable & Gestion-Côte d’Ivoire": 4,
+          "Responsables Commerciaux- Grande Distribution- Côte d’Ivoire": 4,
+          "Directeur Général Assurance IARD-Afrique de l’Est": 4,
+          "Actuaire Senior Compagnie Assurance-Guinée Conakry": 4
+        },
+        "null_count": 700
+      },
+      "nom_entreprise": {
+        "type": "categorical",
+        "unique_count": 60,
+        "top_values": {
+          "Togo": 764,
+          "Iard": 61,
+          "AFRICASHORE": 48,
+          "Btp": 16,
+          "Fmcg": 9,
+          "Recrutement": 8,
+          "JOBRELAIS": 8,
+          "Vie": 6,
+          "Sgi": 6,
+          "KNOWBRIDGE UNIVERSITY INSTITUTE": 6
+        },
+        "null_count": 729
+      },
+      "lieu": {
+        "type": "categorical",
+        "unique_count": 19,
+        "top_values": {
+          "Lomé": 29,
+          "Non spécifié": 25,
+          "Adétikopé": 3,
+          "Déploiement En Milieu Rural": 3,
+          "Sokodé": 3,
+          "Télétravail (deux premiers mois) et ensuite sur site (Lomé)": 2,
+          "Adidogomé-Lomé": 2,
+          "Remote": 2,
+          "Togo": 2,
+          "Grand Lomé": 1
+        },
+        "null_count": 1730
+      },
+      "date_publication": {
+        "type": "categorical",
+        "unique_count": 4,
+        "top_values": {
+          "29.08.2025": 50,
+          "04.06.2025": 24,
+          "26 août 2025": 15,
+          "22.08.2025": 1
+        },
+        "null_count": 1721
+      },
+      "type_contrat": {
+        "type": "categorical",
+        "unique_count": 24,
+        "top_values": {
+          "CDI, CDD & Freelance": 24,
+          "CDD": 13,
+          "CDI & CDD": 9,
+          "Stage": 5,
+          "CDI & Temps partiel": 3,
+          "CDI": 3,
+          "CDD & Stage": 2,
+          "CDD, temps plein": 2,
+          "Temps partiel": 2,
+          "CDI, CDD & Stage": 2
+        },
+        "null_count": 1730
+      },
+      "url_offre": {
+        "type": "categorical",
+        "unique_count": 624,
+        "top_values": {
+          "https://www.emploi.tg/offre-emploi-togo/azure-solutions-architect-mf-249665": 2,
+          "https://www.emploi.tg/offre-emploi-togo/aws-solutions-architect-mf-249664": 2,
+          "https://www.emploi.tg/offre-emploi-togo/aws-cloud-architect-mf-249663": 2,
+          "https://www.emploi.tg/offre-emploi-togo/ux-ui-designer-mf-249662": 2,
+          "https://www.emploi.tg/offre-emploi-togo/test-automation-engineer-mf-249661": 2,
+          "https://www.emploi.tg/offre-emploi-togo/test-validation-engineer-mf-249660": 2,
+          "https://www.emploi.tg/offre-emploi-togo/swift-developer-mf-249659": 2,
+          "https://www.emploi.tg/offre-emploi-togo/ruby-on-rails-developer-mf-249658": 2,
+          "https://www.emploi.tg/offre-emploi-togo/react-developer-mf-249657": 2,
+          "https://www.emploi.tg/offre-emploi-togo/qa-tester-mf-249656": 2
+        },
+        "null_count": 700
+      },
+      "lieu_raw": {
+        "type": "categorical",
+        "unique_count": 19,
+        "top_values": {
+          "Lomé": 29,
+          "Non spécifié": 25,
+          "Adétikopé": 3,
+          "Déploiement En Milieu Rural": 3,
+          "Sokodé": 3,
+          "Télétravail (deux premiers mois) et ensuite sur site (Lomé)": 2,
+          "Togo": 2,
+          "Remote": 2,
+          "Grand Lomé": 1,
+          "Adidogomé-Lomé": 1
+        },
+        "null_count": 1731
+      },
+      "lieu_ville": {
+        "type": "categorical",
+        "unique_count": 2,
+        "top_values": {
+          "Lomé": 32,
+          "Kara": 1
+        },
+        "null_count": 1778
+      },
+      "lieu_pays": {
+        "type": "categorical",
+        "unique_count": 1,
+        "top_values": {
+          "Togo": 35
+        },
+        "null_count": 1776
+      },
+      "type_contrat_raw": {
+        "type": "categorical",
+        "unique_count": 24,
+        "top_values": {
+          "CDI, CDD & Freelance": 24,
+          "CDD": 13,
+          "CDI & CDD": 9,
+          "Stage": 5,
+          "CDI & Temps partiel": 3,
+          "CDI": 3,
+          "CDD & Stage": 2,
+          "Temps partiel": 2,
+          "CDD, Intérim & Stage": 2,
+          "CDI, CDD & Stage": 2
+        },
+        "null_count": 1731
+      },
+      "type_contrat_norm": {
+        "type": "categorical",
+        "unique_count": 5,
+        "top_values": {
+          "CDI": 44,
+          "CDD": 25,
+          "Stage": 6,
+          "Freelance": 3,
+          "Temps partiel": 2
+        },
+        "null_count": 1731
+      },
+      "competences": {
+        "type": "categorical",
+        "unique_count": 30,
+        "top_values": {
+          "leadership": 398,
+          "analyse": 3,
+          "vente": 3,
+          "organisation": 3,
+          "javascript;html;css": 2,
+          "vente;commercial": 2,
+          "audit": 2,
+          "marketing;communication": 2,
+          "azure": 2,
+          "git": 1
+        },
+        "null_count": 1373
+      },
+      "date_publication_raw": {
+        "type": "categorical",
+        "unique_count": 4,
+        "top_values": {
+          "29.08.2025": 50,
+          "04.06.2025": 24,
+          "26 août 2025": 14,
+          "22.08.2025": 1
+        },
+        "null_count": 1722
+      },
+      "date_publication_iso": {
+        "type": "categorical",
+        "unique_count": 1,
+        "top_values": {
+          "2025-08-26": 14
+        },
+        "null_count": 1797
+      },
+      "date_collecte": {
+        "type": "categorical",
+        "unique_count": 1,
+        "top_values": {
+          "2025-08-29": 487
+        },
+        "null_count": 1324
+      },
+      "hash_dedup": {
+        "type": "categorical",
+        "unique_count": 487,
+        "top_values": {
+          "d14c0ff2f1b2da345d5284383397dd82e75e92f2": 1,
+          "c7459c4fdd18f41f6b32a21419ea5efefd46ee03": 1,
+          "1b8e51e0801ed70f2653420d6c8bd08682e59b04": 1,
+          "05347705170103f19f54b626739ded1b10499360": 1,
+          "2362dc3bef23f9ec36b1f09d67c39600e341cf23": 1,
+          "8289c298f12005e101dc9033e93f0970b459103e": 1,
+          "d6cb0edf2fd14a54209ff7e8ad3c58480b4929ff": 1,
+          "1c0f6892aa891d4b9563027ea9966846d8a77480": 1,
+          "200142c5795f123845c2346afd7fcd652c8dcd4d": 1,
+          "75a078cadf61290c690aaf61135c8e4d6c803d1e": 1
+        },
+        "null_count": 1324
+      },
+      "secteur_rule": {
+        "type": "categorical",
+        "unique_count": 4,
+        "top_values": {
+          "TIC": 470,
+          "Ingénierie": 7,
+          "Marketing": 1,
+          "Education": 1
+        },
+        "null_count": 1332
+      }
+    },
+    "temporal_analysis": {
+      "date_range": {
+        "start": "2025-09-03",
+        "end": "2025-10-03"
+      },
+      "by_day_of_week": {
+        "Monday": 71,
+        "Wednesday": 42,
+        "Friday": 10,
+        "Tuesday": 2
+      },
+      "by_hour": {
+        "0": 125
+      },
+      "recent_trend": 0
+    },
+    "geographic_analysis": {
+      "top_locations": {
+        "Lomé": 54,
+        "Adétikopé": 3,
+        "Déploiement En Milieu Rural": 3,
+        "Togo": 2,
+        "Sokodé": 2,
+        "Novissi": 2,
+        "Agou": 1,
+        "Cité Millénium": 1,
+        "Fontenay-sous-Bois": 1,
+        "Chargé de Relation Client H/F": 1,
+        "Lomé Adakpame Awana": 1,
+        "Paris": 1,
+        "Lomé, Quarteier Agbalepedo": 1,
+        "Télétravail": 1,
+        "Lomé, Agbalépédogan": 1,
+        "Lomé Adidogomé, Sagbado": 1,
+        "Zone Adétikopé": 1,
+        "Lome": 1,
+        "Pagala": 1,
+        "Super-Taco, Lomée, Togo": 1
+      },
+      "location_diversity": 66,
+      "concentration_index": 0.02981778023191607
+    }
+  },
+  "competencies": {
+    "technical_skills": {
+      "python": 1,
+      "sql": 1,
+      "java": 1,
+      "css": 1,
+      "javascript": 1,
+      "react": 1
+    },
+    "soft_skills": {
+      "leadership": 16,
+      "équipe": 9,
+      "communication": 4,
+      "analyse": 2,
+      "organisation": 1
+    },
+    "industry_skills": {
+      "finance": 4,
+      "audit": 4,
+      "commercial": 4,
+      "comptabilité": 3,
+      "vente": 2,
+      "marketing": 1,
+      "juridique": 1
+    },
+    "tools_technologies": {},
+    "certifications": {}
+  },
+  "trends": {
+    "growing_sectors": {
+      "www.emploi.tg": {
+        "TIC/Digital": 120,
+        "Finance/Banque": 11,
+        "Marketing/Communication": 28,
+        "Santé": 4,
+        "Education": 10,
+        "Ingénierie": 25,
+        "RH/Management": 10,
+        "Logistique/Transport": 6
+      },
+      "www.emploitogo.info": {
+        "TIC/Digital": 2
+      },
+      "emploi_tg_offres": {},
+      "offres_emploi": {
+        "TIC/Digital": 605,
+        "Finance/Banque": 7,
+        "Marketing/Communication": 13,
+        "Santé": 1,
+        "Education": 4,
+        "Ingénierie": 9,
+        "RH/Management": 7,
+        "Logistique/Transport": 2
+      },
+      "offres_emploi_normalise": {
+        "TIC/Digital": 469,
+        "Finance/Banque": 7,
+        "Marketing/Communication": 13,
+        "Santé": 1,
+        "Education": 4,
+        "Ingénierie": 9,
+        "RH/Management": 7,
+        "Logistique/Transport": 2
+      },
+      "offres_secteur": {}
+    },
+    "emerging_skills": {
+      "Tech_Emergent": 1319,
+      "Tech_Stable": 21,
+      "Digital_Marketing": 13,
+      "Data_Analysis": 1732
+    },
+    "contract_trends": {
+      "www.emploi.tg": {
+        "Contrat proposé\n                             :CDI, CDD & Freelance": 36,
+        "Contrat proposé\n                             :CDD": 28,
+        "Contrat proposé\n                             :CDI & CDD": 11,
+        "Contrat proposé\n                             :CDI": 9,
+        "Contrat proposé\n                             :Stage": 6,
+        "Contrat proposé\n                             :CDI & Freelance": 6,
+        "Contrat proposé\n                             :CDI, CDD & Stage": 3,
+        "Contrat proposé\n                             :CDI, CDD & Temps partiel": 3,
+        "Contrat proposé\n                             :CDD, Intérim & Stage": 2,
+        "Contrat proposé\n                             :CDI & Temps partiel": 2,
+        "Contrat proposé\n                             :Alternance": 2,
+        "Contrat proposé\n                             :CDD & Stage": 2,
+        "Contrat proposé\n                             :Freelance": 2,
+        "Contrat proposé\n                             :CDD & Intérim": 2,
+        "Contrat proposé\n                             :Temps partiel": 2,
+        "Contrat proposé\n                             :CDD, Freelance & Temps partiel": 1,
+        "Contrat proposé\n                             :CDD, Stage & Temps partiel": 1,
+        "Contrat proposé\n                             :Stage & Temps partiel": 1,
+        "Contrat proposé\n                             :CDD & Freelance": 1,
+        "Contrat proposé\n                             :Statutaire": 1,
+        "Contrat proposé\n                             :Stage, Freelance & Temps partiel": 1,
+        "Contrat proposé\n                             :Freelance & Temps partiel": 1,
+        "Contrat proposé\n                             :CDD, Freelance & Alternance": 1,
+        "Contrat proposé\n                             :CDD & Temps partiel": 1
+      },
+      "www.emploitogo.info": {
+        "https://www.emploitogo.info/une-secretaire-de-direction-stage-16-01-2022/": 1,
+        "NB: à la fin des différents contrats,les postulants bénéficieront d’un suivi et accompagnement de laPart de l’agence pour la réalisation de leurs différents projets": 1
+      },
+      "emploi_tg_offres": {
+        "CDI, CDD & Freelance": 36,
+        "CDD": 13,
+        "CDI & CDD": 12,
+        "CDI & Freelance": 6,
+        "Stage": 3,
+        "CDI & Temps partiel": 3,
+        "CDD & Stage": 2,
+        "Temps partiel": 2,
+        "CDI, CDD & Stage": 2,
+        "Freelance": 1,
+        "CDI": 1,
+        "CDD & Freelance": 1,
+        "CDI, CDD, Intérim, Stage, Freelance, Alternance, Temps partiel & Statutaire": 1,
+        "CDD, Stage & Temps partiel": 1,
+        "Stage & Temps partiel": 1
+      },
+      "offres_emploi": {
+        "CDI, CDD & Freelance": 24,
+        "CDD": 13,
+        "CDI & CDD": 9,
+        "Stage": 5,
+        "CDI & Temps partiel": 3,
+        "CDI": 3,
+        "CDD & Stage": 2,
+        "CDD, temps plein": 2,
+        "Temps partiel": 2,
+        "CDI, CDD & Stage": 2,
+        "CDD, Intérim & Stage": 2,
+        "Freelance": 2,
+        "Contrat CDD avec période d’essai de 1 mois (contrat projet)": 1,
+        "CDD de 6 mois renouvelable": 1,
+        "CDD de 01 renouvelable dont 03 mois d’éssai": 1,
+        "CDD de 01 an renouvelable dont 02 mois d’éssai": 1,
+        "CDD & Freelance": 1,
+        "CDI, CDD, Intérim, Stage, Freelance, Alternance, Temps partiel & Statutaire": 1,
+        "Stage & Temps partiel": 1,
+        "CDI, CDD & Intérim": 1,
+        "CDD & Intérim": 1,
+        "CDD, Stage & Temps partiel": 1,
+        "Freelance & Temps partiel": 1,
+        "CDI, CDD & Temps partiel": 1
+      },
+      "offres_emploi_normalise": {
+        "CDI, CDD & Freelance": 24,
+        "CDD": 13,
+        "CDI & CDD": 9,
+        "Stage": 5,
+        "CDI & Temps partiel": 3,
+        "CDI": 3,
+        "CDD & Stage": 2,
+        "Temps partiel": 2,
+        "CDD, Intérim & Stage": 2,
+        "CDI, CDD & Stage": 2,
+        "Freelance": 2,
+        "CDD, temps plein": 1,
+        "Contrat CDD avec période d’essai de 1 mois (contrat projet)": 1,
+        "CDD de 6 mois renouvelable": 1,
+        "CDD de 01 renouvelable dont 03 mois d’éssai": 1,
+        "CDD de 01 an renouvelable dont 02 mois d’éssai": 1,
+        "CDD & Freelance": 1,
+        "CDI, CDD, Intérim, Stage, Freelance, Alternance, Temps partiel & Statutaire": 1,
+        "Stage & Temps partiel": 1,
+        "CDI, CDD & Intérim": 1,
+        "CDD & Intérim": 1,
+        "CDD, Stage & Temps partiel": 1,
+        "Freelance & Temps partiel": 1,
+        "CDI, CDD & Temps partiel": 1
+      },
+      "offres_secteur": {}
+    },
+    "geographic_opportunities": {
+      "www.emploi.tg": {
+        "Lomé": 54,
+        "Déploiement En Milieu Rural": 3,
+        "Adétikopé": 3,
+        "Sokodé": 2,
+        "Novissi": 2,
+        "Togo": 2,
+        "Agou": 1,
+        "Cité Millénium": 1,
+        "Chargé de Relation Client H/F": 1,
+        "Lomé Adakpame Awana": 1
+      },
+      "www.emploitogo.info": {
+        "Bonjour le Directeur Général de CIMTOGO.Je réponds au nom de KANGNI-SOUKPE Kankoévi Yannick. J’ai 24ans et je suis étudiant à Lomé. Je suis à la recherche d’un emploi.s’il vous plaît si vous pouvez m’accepter à rejoindre votre équipe au sein de votre société ça me fera plaisir.mes sincères salutations à vous.merci.": 1
+      },
+      "emploi_tg_offres": {
+        "Non spécifié": 43,
+        "Lomé": 21,
+        "Sokodé": 3,
+        "Déploiement En Milieu Rural": 3,
+        "Adétikopé": 3,
+        "Grand Popo": 2,
+        "Togo": 2,
+        "Remote": 2,
+        "Zone Adétikopé": 1,
+        "Lomé (Togo)": 1
+      },
+      "offres_emploi": {
+        "Lomé": 29,
+        "Non spécifié": 25,
+        "Adétikopé": 3,
+        "Déploiement En Milieu Rural": 3,
+        "Sokodé": 3,
+        "Télétravail (deux premiers mois) et ensuite sur site (Lomé)": 2,
+        "Adidogomé-Lomé": 2,
+        "Remote": 2,
+        "Togo": 2,
+        "Grand Lomé": 1
+      },
+      "offres_emploi_normalise": {
+        "Lomé": 29,
+        "Non spécifié": 25,
+        "Adétikopé": 3,
+        "Déploiement En Milieu Rural": 3,
+        "Sokodé": 3,
+        "Télétravail (deux premiers mois) et ensuite sur site (Lomé)": 2,
+        "Togo": 2,
+        "Remote": 2,
+        "Grand Lomé": 1,
+        "Adidogomé-Lomé": 1
+      },
+      "offres_secteur": {}
+    }
+  },
+  "analysis_date": "2025-10-10T09:30:21.259927",
+  "insights": {
+    "opportunities": [
+      "Secteur IT en croissance",
+      "Demande forte en compétences digitales"
+    ],
+    "top_skills": [
+      "Excel",
+      "Communication",
+      "Analyse"
+    ],
+    "growing_sectors": [
+      "TIC",
+      "Finance",
+      "Marketing"
+    ],
+    "recommendations": [
+      "Développer ses compétences digitales",
+      "Se former aux outils data"
+    ],
+    "emerging_trends": [
+      "Intelligence artificielle",
+      "Télétravail",
+      "Compétences vertes"
+    ],
+    "ai_analysis": "{\n  \"opportunities\": \"Il y a plusieurs opportunités d'emploi dans le secteur TIC/Digital, Finance/Banque, Marketing/Communication, Ingénierie, RH/Management et Logistique/Transport. Les villes de Lomé et Sokodé semblent être les plus actives en termes de postes d'emploi.\",\n\n  \"top_skills\": {\n    \"technical_skills\": \"Les compétences techniques les plus demandées sont Python, SQL, Java, CSS, JavaScript, React. Les candidats devraient donc se concentrer sur l'acquisition de ces compétences.\",\n\n    \"soft_skills\": \"Les compétences de type leadership, équipe, communication, analyse et organisation sont les plus recherchées. Les candidats devraient donc travailler sur leur développement de ces compétences.\",\n\n    \"industry_skills\": \"Les compétences spécifiques à l'industrie les plus demandées sont celles de la finance, de l'audit, du commerce, de la comptabilité, de la vente, du marketing et du droit.\",\n  },\n\n  \"growing_sectors\": \"Les secteurs en croissance sont le TIC/Digital, la Finance/Banque, le Marketing/Communication, la Santé, l'Éducation, l'Ingénierie, le RH/Management et la Logistique/Transport.\",\n\n  \"recommendations\": \"Les demandeurs d'emploi devraient se concentrer sur les secteurs en croissance et sur les compétences les plus demandées. Ils devraient également être prêts à travailler dans différentes villes, notamment Lomé et Sokodé.\",\n\n  \"emerging_trends\": \"Les tendances émergentes sont Tech_Emergent, Tech_Stable, Digital_Marketing et Data_Analysis.\"\n}"
+  }
+}

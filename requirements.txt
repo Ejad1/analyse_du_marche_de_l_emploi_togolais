@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-openai
+langchain-mistralai
+requests
+beautifulsoup4
+pandas
+matplotlib
+crawl4ai
+markdownify
+python-dotenv

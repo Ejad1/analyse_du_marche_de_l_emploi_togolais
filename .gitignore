@@ -1,0 +1,16 @@
+# Environnement virtuel Python
+.venv/
+
+# Fichiers de cache Python
+__pycache__/
+*.pyc
+
+# Fichiers de log
+*.log
+
+# Fichiers d'environnement (pour ne pas exposer de clés API)
+.env
+
+# Fichiers générés par le système d'exploitation
+.DS_Store
+Thumbs.db
